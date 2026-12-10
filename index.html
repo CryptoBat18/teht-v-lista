@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehtävälista</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snowflakes" aria-hidden="true">
+    <span>❄</span><span>❅</span><span>❆</span><span>❄</span><span>❅</span>
+    <span>❆</span><span>❄</span><span>❅</span><span>❆</span><span>❄</span>
+  </div>
+
+  <div class="wrapper">
+    <main class="container">
+      <h1>Tehtävälista</h1>
+      <form id="task-form" class="input-group">
+        <input 
+          type="text" 
+          id="task-input" 
+          placeholder="Kirjoita uusi tehtävä..." 
+          aria-label="Uusi tehtävä"
+          required
+        >
+        <button type="submit">Lisää</button>
+      </form>
+      <p class="hint">Klikkaa tehtävää merkitäksesi valmiiksi. Järjestele nuolilla tai raahaamalla.</p>
+      <ul id="task-list"></ul>
+    </main>
+
+    <section class="game-box" aria-label="Jouluinen minipeli">
+      <div class="game-header">
+        <span>🎁 Lahjajahti</span>
+        <span>Pisteet: <strong id="game-score">0</strong></span>
+        <button type="button" id="reset-score-btn" class="reset-btn">Nollaa</button>
+      </div>
+      <div id="game-area" class="game-area">
+        <button type="button" id="gift-target" class="gift-target">🎁</button>
+      </div>
+      <p id="game-msg" class="game-msg">Nappaa lahjoja (+1p) ja pipareita (+2p), varo hiiliä (-2p)!</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
